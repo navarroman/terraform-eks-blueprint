@@ -1,3 +1,5 @@
+> Production-style EKS baseline with Terraform, IRSA, ALB ingress, and CloudWatch observability.
+
 # Kubernetes (EKS) Terraform Blueprint + CloudWatch Observability
 
 This repo provisions a production-style Kubernetes baseline on AWS using EKS:
